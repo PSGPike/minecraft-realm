@@ -10,4 +10,5 @@ export const players: Player[] = [
   { name: "Maui",    color: "#38bdf8" },
   { name: "Kira",    color: "#fb7185" },
   { name: "Gavin",   color: "#fb923c" },
+  { name: "Lily",    color: "#f9a8d4" },
 ];
