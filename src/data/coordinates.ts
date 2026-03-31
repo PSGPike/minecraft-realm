@@ -28,6 +28,7 @@ export const coordinates: Coordinate[] = [
   { name: "Pillager Outpost #2",     x: -994,  z: -2080, category: 'poi',    icon: '🏴' },
   { name: "Skeleton Spawner",        x: -511,  z: -26,   category: 'poi',    icon: '🦴' },
   { name: "Zombie Villager Cave",    x: -253,  z: 76,    category: 'poi',    icon: '🧟' },
+  { name: "Mooshroom Biome",         x: 42,    z: 989,   category: 'poi',    icon: '🍄' },
   // Nether
   { name: "Nether Portal",  x: -101, y: 115, z: -4,   category: 'nether', icon: '🔮' },
   { name: "Nether Fortress",x: -70,          z: -290,  category: 'nether', icon: '🔥' },
