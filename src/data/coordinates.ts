@@ -19,6 +19,7 @@ export const coordinates: Coordinate[] = [
   { name: "Gavin's House",   x: -1776, z: -1475, category: 'home',   icon: '🏠', player: 'Gavin' },
   // Points of Interest
   { name: "Skulk City",              x: -650,  z: -41,   category: 'poi',    icon: '💀' },
+  { name: "Skulk City #2",           x: 3701,  z: -837,  category: 'poi',    icon: '💀' },
   { name: "Mining Ravine Entrance",  x: -694,  z: 11,    category: 'poi',    icon: '⛏️' },
   { name: "Trial Chamber",           x: -496,  z: 65,    category: 'poi',    icon: '⚔️' },
   { name: "Swamp",                   x: 328,   z: -297,  category: 'poi',    icon: '🌿' },
