@@ -18,7 +18,8 @@ export const coordinates: Coordinate[] = [
   { name: "Kira's House",    x: -920,  z: -200,  category: 'home',   icon: '🏠', player: 'Kira' },
   { name: "Gavin's House",   x: -1776, z: -1475, category: 'home',   icon: '🏠', player: 'Gavin' },
   // Points of Interest
-  { name: "Skulk City",              x: 3701,  z: -837,  category: 'poi',    icon: '💀' },
+  { name: "Skulk City #1",            x: -650,  z: -41,   category: 'poi',    icon: '💀' },
+  { name: "Skulk City #2",            x: 3701,  z: -837,  category: 'poi',    icon: '💀' },
   { name: "Mining Ravine Entrance",  x: -694,  z: 11,    category: 'poi',    icon: '⛏️' },
   { name: "Trial Chamber",           x: -496,  z: 65,    category: 'poi',    icon: '⚔️' },
   { name: "Swamp",                   x: 328,   z: -297,  category: 'poi',    icon: '🌿' },
@@ -37,7 +38,7 @@ export const coordinates: Coordinate[] = [
 ];
 
 export const notes: string[] = [
-  "Skulk City (3701, -837) and Mining Ravine (-694, 11) are in different areas of the map.",
+  "Skulk City #1 (-650, -41) and Mining Ravine (-694, 11) are ~44 blocks apart on X — may be connected underground.",
   "Mending is biome-locked to swamp librarians. Nearest swamp: 328, -297.",
   "Nether coordinates operate at 1:8 scale relative to the Overworld.",
   "Server: Bedrock Edition 1.21 (Tricky Trials)",
