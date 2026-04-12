@@ -29,6 +29,7 @@ export const coordinates: Coordinate[] = [
   { name: "Water Temple",            x: -1932, z: -290,  category: 'poi',    icon: '🌊' },
   { name: "Water Temple #2",         x: 3300,  z: -63,   category: 'poi',    icon: '🌊' },
   { name: "Water Temple #3",         x: 3300,  z: -63,   category: 'poi',    icon: '🌊' },
+  { name: "Water Temple #4",         x: 2812,  z: -820,  category: 'poi',    icon: '🌊' },
   { name: "Pillager Outpost #1",     x: -2194, z: -826,  category: 'poi',    icon: '🏴' },
   { name: "Pillager Outpost #2",     x: -994,  z: -2080, category: 'poi',    icon: '🏴' },
   { name: "Skeleton Spawner",        x: -511,  z: -26,   category: 'poi',    icon: '🦴' },
