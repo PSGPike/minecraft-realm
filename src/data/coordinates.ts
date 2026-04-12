@@ -20,6 +20,7 @@ export const coordinates: Coordinate[] = [
   // Points of Interest
   { name: "Skulk City",              x: -650,  z: -41,   category: 'poi',    icon: '💀' },
   { name: "Skulk City #2",           x: 3701,  z: -837,  category: 'poi',    icon: '💀' },
+  { name: "Ancient City",            x: 4110,  y: -49, z: -1064, category: 'poi',    icon: '🏛️' },
   { name: "Mining Ravine Entrance",  x: -694,  z: 11,    category: 'poi',    icon: '⛏️' },
   { name: "Trial Chamber",           x: -496,  z: 65,    category: 'poi',    icon: '⚔️' },
   { name: "Swamp",                   x: 328,   z: -297,  category: 'poi',    icon: '🌿' },
